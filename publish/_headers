@@ -1,0 +1,13 @@
+# 安装清单与离线脚本的 MIME 必须对，否则浏览器直接不认（Cloudflare Pages / Netlify 认这个文件）
+/manifest.webmanifest
+  Content-Type: application/manifest+json
+
+/manifest.json
+  Content-Type: application/json
+
+/sw.js
+  Content-Type: text/javascript
+  Cache-Control: no-cache
+
+/index.html
+  Cache-Control: no-cache

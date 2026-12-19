@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "云舒流年笺 · 个人数字收纳箱",
+  "short_name": "流年笺",
+  "description": "打卡、便签、日历、统计，全在本地的一块小天地。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#FFF8F0",
+  "theme_color": "#FF8A5B",
+  "categories": ["productivity", "lifestyle"],
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
